@@ -149,7 +149,7 @@ async function main() {
 
   process.stdout.write(
     `${JSON.stringify({
-      client: '@x402/fetch@2.28.0',
+      client: '@x402/fetch@2.33.0',
       network: BASE_MAINNET_NETWORK,
       payer: account.address,
       initialStatus: 402,
