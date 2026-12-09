@@ -87,7 +87,7 @@ async function main() {
 
     process.stdout.write(
       `${JSON.stringify({
-        client: '@x402/mcp@2.28.0',
+        client: '@x402/mcp@2.33.0',
         network: BASE_MAINNET_NETWORK,
         payer: account.address,
         paymentMade: true,
